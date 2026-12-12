@@ -9,8 +9,8 @@ This compiled binary by default works and tested on **Windows 10** and **Linux(U
 - *.c files download and replace them under **wolfssl_maindirectoryname/wolfcrypt/src/** directory 
 
 # Compiling (Windows)
-1. Include **user_settings.h** in **Windows** to your **wolfssl/IDE/Win**.
-2. Include **user_settings.h** in **Win10** to your **wolfssl/IDE/Win**.
+1. Include **user_settings.h** in **Windows** to your **wolfssl/IDE/WIN**.
+2. Include **user_settings.h** in **Win10** to your **wolfssl/IDE/WIN10**.
 3. Right click on **wolfssl64.sln** in **Visual Studio**.
 4. Click on **Properties**.
 5. Find **Configuration Properties**.
